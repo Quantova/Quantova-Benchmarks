@@ -68,3 +68,7 @@ The first build compiles the whole stack and takes a few minutes. Each harness c
 parallel result against the sequential state root before it prints, so a wrong build cannot
 produce a flattering number. Your absolute figures track the core count of your machine, the
 shape holds across hardware.
+
+## Security
+
+The Quantova stack has been independently audited by [NioLabs](https://niolabs.io), and the Quantova cryptography and chain are covered by a live public bug bounty with [HackenProof](https://hackenproof.com/programs/quantova) where independent security researchers continue to test the code for rewards. The chain is at testnet.
